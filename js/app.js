@@ -17,3 +17,12 @@ function pintarProductes(llista) {
 }
 
 pintarProductes(productes);
+
+buscador.addEventListener('input', () => {
+  const text = buscador.value.toLowerCase();
+  const filtrats = productes.filter(p =>
+    p.nom.toLowerCase().includes(text) ||
+    p.descripcio.toLowerCase().includes(text)
+  );
+  pintarProductes(filtrats);
+});
