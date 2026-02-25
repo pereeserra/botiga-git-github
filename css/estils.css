@@ -30,8 +30,11 @@ header {
   text-decoration: none;
   color: inherit;
   border-radius: 8px;
+  transition: transform .1s ease, box-shadow .1s ease;
 }
 
 .card:hover {
   background: #fafafa;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
 }
